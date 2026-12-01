@@ -12,6 +12,7 @@
 | [sportsee-dashboard](https://github.com/aymeric-gatat/sportsee-dashboard) | Tableau de bord d'analytics sportives avec graphiques | React · Recharts · Node |
 | [argent-bank](https://github.com/aymeric-gatat/argent-bank) | Application bancaire avec authentification JWT | React · Redux Toolkit |
 | [hrnet](https://github.com/aymeric-gatat/hrnet) | Migration d'une appli RH de jQuery vers React | React |
+| [bingo](https://github.com/aymeric-gatat/bingo) | Bingo des analogies entre collègues : compteur, statistiques et grilles générées | Next.js · MongoDB · Recharts |
 | [tablio](https://github.com/aymeric-gatat/tablio) | Composant React de tableau (tri, pagination, recherche) publié sur npm | React · Vite |
 
 ## Compétences
